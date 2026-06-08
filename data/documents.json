@@ -1,0 +1,31 @@
+[
+  {
+    "filename": "sample-uae-labour-overview-en.txt",
+    "title": "Overview: UAE Labour Relations (placeholder sample)",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1541",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "fileId": "file-QhxUTeqdCBg94htkQSjwSW"
+  },
+  {
+    "filename": "labour-law-33-2021-en.pdf",
+    "title": "Federal Decree-Law No. 33 of 2021 on the Regulation of Labour Relations",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1541",
+    "jurisdiction": "Federal",
+    "language": "en"
+  },
+  {
+    "filename": "cybercrimes-law-34-2021-en.pdf",
+    "title": "Federal Decree-Law No. 34 of 2021 on Countering Rumours and Cybercrimes",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1526",
+    "jurisdiction": "Federal",
+    "language": "en"
+  },
+  {
+    "filename": "commercial-companies-law-32-2021-en.pdf",
+    "title": "Federal Decree-Law No. 32 of 2021 on Commercial Companies",
+    "url": "https://uaelegislation.gov.ae/en/legislations",
+    "jurisdiction": "Federal",
+    "language": "en"
+  }
+]

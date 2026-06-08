@@ -1,0 +1,36 @@
+PLACEHOLDER SAMPLE DOCUMENT - replace with official legal texts before production use.
+
+Source: Federal Decree-Law No. 33 of 2021 on the Regulation of Labour Relations (UAE).
+Official URL: https://uaelegislation.gov.ae/en/legislations/1541
+
+This short overview exists only so the ingestion pipeline and RAG flow can be tested
+end to end. It is NOT a complete or authoritative legal text. Always rely on the official
+Arabic original; the English translation is provided for convenience only.
+
+General points commonly addressed by UAE labour law:
+
+1. Scope
+   Federal Decree-Law No. 33 of 2021 regulates labour relations in the private sector
+   in the United Arab Emirates. It does not apply to government employees or to free
+   zones with their own employment frameworks (for example, DIFC and ADGM apply their
+   own employment regulations).
+
+2. Employment contracts
+   Employment must be based on a fixed-term written contract. The contract sets out the
+   wage, working hours, leave, notice period, and the duration of the term.
+
+3. Working hours
+   The standard maximum is 8 hours per day or 48 hours per week, with reductions during
+   the holy month of Ramadan. Overtime is compensated according to the law.
+
+4. Leave
+   Employees are entitled to annual leave, sick leave, and other statutory leave
+   such as maternity leave, subject to the conditions in the law and its executive
+   regulations.
+
+5. End of service
+   On termination, eligible employees may be entitled to an end-of-service gratuity
+   calculated on the basis of their basic wage and length of service.
+
+For exact articles, current wording, and any later amendments, consult the official
+source above or a licensed lawyer in the UAE.

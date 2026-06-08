@@ -1,0 +1,70 @@
+import { openai, config, hasKnowledgeBase } from "../config/openai";
+import { SYSTEM_INSTRUCTIONS } from "../prompts/system";
+
+export interface FileCitation {
+  fileId?: string;
+  filename?: string;
+}
+
+export interface ConsultResult {
+  answer: string;
+  responseId: string;
+  citations: FileCitation[];
+}
+
+/**
+ * Calls the Responses API with the file_search tool so the model answers
+ * grounded in the legal knowledge base (Vector Store) and returns citations.
+ */
+export async function consult(
+  message: string,
+  previousResponseId?: string
+): Promise<ConsultResult> {
+  const tools = hasKnowledgeBase
+    ? [
+        {
+          type: "file_search" as const,
+          vector_store_ids: [config.vectorStoreId],
+        },
+      ]
+    : [];
+
+  const response = await openai.responses.create({
+    model: config.answerModel,
+    instructions: SYSTEM_INSTRUCTIONS,
+    input: message,
+    tools,
+    ...(previousResponseId ? { previous_response_id: previousResponseId } : {}),
+  });
+
+  return {
+    answer: response.output_text ?? "",
+    responseId: response.id,
+    citations: extractCitations(response),
+  };
+}
+
+/**
+ * Pulls file_citation annotations out of the Responses API output so we can
+ * map them to human-readable source links later.
+ */
+function extractCitations(response: any): FileCitation[] {
+  const citations: FileCitation[] = [];
+
+  for (const item of response.output ?? []) {
+    if (item.type !== "message") continue;
+    for (const content of item.content ?? []) {
+      if (content.type !== "output_text") continue;
+      for (const annotation of content.annotations ?? []) {
+        if (annotation.type === "file_citation") {
+          citations.push({
+            fileId: annotation.file_id,
+            filename: annotation.filename,
+          });
+        }
+      }
+    }
+  }
+
+  return citations;
+}
