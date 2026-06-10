@@ -1,0 +1,30 @@
+TOPIC: Real estate - registration, purchase and sale of property
+JURISDICTION: Federal + Emirate (Dubai / Abu Dhabi / Sharjah)
+LANGUAGE: en
+OFFICIAL SOURCE: https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae ; https://dubailand.gov.ae/
+NOTE: Official-sourced summary for guidance. Property rules differ by emirate; confirm with the relevant Land Department. Verify at the source.
+
+BUYING, SELLING AND REGISTERING PROPERTY IN THE UAE
+
+General principles
+- Laws on property ownership by expatriates differ from one emirate to another.
+- Foreign (non-GCC) nationals can generally own property on a freehold or long-leasehold basis only within designated investment areas defined by each emirate.
+
+Dubai
+- Authority: Dubai Land Department (DLD); transactions are completed at DLD-approved Real Estate Registration Trustee centres.
+- Legal basis: Law No. 7 of 2006 Concerning Real Property Registration in the Emirate of Dubai. A transaction that creates, transfers, amends, or extinguishes real property rights is not valid unless recorded in the DLD Property Register.
+- Typical purchase/sale steps:
+  1. Buyer and seller sign a Memorandum of Understanding (MoU), commonly the DLD "Form F".
+  2. Obtain a No-Objection Certificate (NOC) from the developer (confirming no outstanding service charges).
+  3. Attend a DLD Trustee Office to transfer ownership.
+  4. Pay fees - notably the DLD transfer/registration fee of 4% of the sale value (typically paid by the buyer), plus title deed, trustee, and admin fees.
+  5. DLD issues the Title Deed in the buyer's name.
+- Ownership can be verified via the DLD website or the Dubai REST app.
+
+Abu Dhabi
+- Authority: Abu Dhabi Real Estate Centre (ADREC) manages registration, ownership verification, and leasing contracts.
+
+Other emirates
+- Sharjah and other emirates have their own rules and authorities for expatriate ownership and registration.
+
+For exact designated areas, fees, documents, and procedures, consult the relevant Land Department or a licensed UAE real estate / legal advisor.

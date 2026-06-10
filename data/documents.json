@@ -1,31 +1,74 @@
 [
   {
-    "filename": "sample-uae-labour-overview-en.txt",
-    "title": "Overview: UAE Labour Relations (placeholder sample)",
-    "url": "https://uaelegislation.gov.ae/en/legislations/1541",
+    "filename": "family-personal-status-citizens-en.txt",
+    "title": "Personal Status Law for UAE citizens (Federal Law No. 28 of 2005; updated by Federal Decree-Law No. 41 of 2024)",
+    "url": "https://u.ae/en/information-and-services/social-affairs/law-for-personal-affairs",
     "jurisdiction": "Federal",
     "language": "en",
-    "fileId": "file-QhxUTeqdCBg94htkQSjwSW"
+    "topic": "family",
+    "fileId": "file-7vSDVdJMFuySpvJMePedyP"
   },
   {
-    "filename": "labour-law-33-2021-en.pdf",
-    "title": "Federal Decree-Law No. 33 of 2021 on the Regulation of Labour Relations",
-    "url": "https://uaelegislation.gov.ae/en/legislations/1541",
-    "jurisdiction": "Federal",
-    "language": "en"
+    "filename": "family-civil-personal-status-non-muslims-en.txt",
+    "title": "Civil Personal Status for non-Muslims (Federal Decree-Law No. 41 of 2022; Abu Dhabi Law No. 14 of 2021)",
+    "url": "https://u.ae/en/information-and-services/social-affairs/marriages/personal-status-affairs-for-non-muslims",
+    "jurisdiction": "Federal + Abu Dhabi",
+    "language": "en",
+    "topic": "family",
+    "fileId": "file-SsuS14mxSmoVZ37cB2o2uM"
   },
   {
-    "filename": "cybercrimes-law-34-2021-en.pdf",
-    "title": "Federal Decree-Law No. 34 of 2021 on Countering Rumours and Cybercrimes",
-    "url": "https://uaelegislation.gov.ae/en/legislations/1526",
+    "filename": "family-divorce-steps-en.txt",
+    "title": "Steps for filing a divorce in the UAE",
+    "url": "https://u.ae/en/information-and-services/social-affairs/divorce-in-the-uae/steps-for-filing-a-divorce-in-the-uae",
     "jurisdiction": "Federal",
-    "language": "en"
+    "language": "en",
+    "topic": "family",
+    "fileId": "file-QZk6vKJk75wSgViPXfvaMu"
   },
   {
-    "filename": "commercial-companies-law-32-2021-en.pdf",
-    "title": "Federal Decree-Law No. 32 of 2021 on Commercial Companies",
-    "url": "https://uaelegislation.gov.ae/en/legislations",
+    "filename": "freezones-company-setup-en.txt",
+    "title": "Establishing a company in a UAE free zone",
+    "url": "https://www.moet.gov.ae/en/establishing-business-in-free-zones",
+    "jurisdiction": "Federal + Free Zones",
+    "language": "en",
+    "topic": "free-zones",
+    "fileId": "file-WyYmFqBUzK36CVwa1Vw12u"
+  },
+  {
+    "filename": "freezones-company-closure-en.txt",
+    "title": "Closing / deregistering a business in a UAE free zone",
+    "url": "https://u.ae/en/information-and-services/business/doing-business-in-free-zones/closing-a-business-in-a-free-zone-",
+    "jurisdiction": "Free Zones",
+    "language": "en",
+    "topic": "free-zones",
+    "fileId": "file-6pLe1DP2o1ARLgx7ZLiWaU"
+  },
+  {
+    "filename": "tax-overview-legislation-en.txt",
+    "title": "UAE tax legislation overview (Corporate Tax, VAT, Excise)",
+    "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
     "jurisdiction": "Federal",
-    "language": "en"
+    "language": "en",
+    "topic": "tax",
+    "fileId": "file-8jzWiaMzgjKgVtMx9WfKn3"
+  },
+  {
+    "filename": "tax-residency-certificate-en.txt",
+    "title": "Tax Residency / Tax Domicile Certificate (registration and renewal)",
+    "url": "https://u.ae/en/information-and-services/business/obtaining-certificates-and-licences/obtaining-certificates-and-permits",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "tax-residency",
+    "fileId": "file-3cVav1braNtzHdYDdgUFs9"
+  },
+  {
+    "filename": "realestate-property-registration-en.txt",
+    "title": "Real estate: registration, purchase and sale of property in the UAE",
+    "url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae",
+    "jurisdiction": "Federal + Emirate",
+    "language": "en",
+    "topic": "real-estate",
+    "fileId": "file-N8KQZhQtph4LDZsfaD3eRy"
   }
 ]

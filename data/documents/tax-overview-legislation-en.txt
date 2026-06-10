@@ -1,0 +1,32 @@
+TOPIC: UAE tax legislation (overview)
+JURISDICTION: Federal
+LANGUAGE: en
+OFFICIAL SOURCE: https://u.ae/en/information-and-services/finance-and-investment/taxation ; https://tax.gov.ae/en/
+NOTE: Official-sourced summary for guidance. Rates, thresholds, and rules change; confirm current figures with the Federal Tax Authority and the original decree-laws. The Arabic original prevails.
+
+UAE TAXATION OVERVIEW
+
+General position
+- The UAE does not levy personal income tax on individuals' salaries/wages.
+- The Federal Tax Authority (FTA) administers federal taxes; filings and payments are made through the EmaraTax digital platform (https://eservices.tax.gov.ae).
+
+Corporate Tax (CT)
+- Legal basis: Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses. Effective for financial years starting on or after 1 June 2023.
+- Standard rate: 0% on taxable income up to AED 375,000, and 9% on taxable income above AED 375,000.
+- A different rate applies to large multinationals in scope of the OECD Pillar Two global minimum tax rules.
+- Free zone entities ("Qualifying Free Zone Persons") may benefit from a 0% rate on "qualifying income" if conditions are met.
+
+Value Added Tax (VAT)
+- Legal basis: Federal Decree-Law No. 8 of 2017 on Value Added Tax. Introduced on 1 January 2018.
+- Standard rate: 5%. Certain supplies are zero-rated or exempt.
+- Registration thresholds: mandatory registration when taxable supplies exceed AED 375,000 per year; voluntary registration from AED 187,500.
+
+Excise Tax
+- Legal basis: Federal Decree-Law No. 7 of 2017 on Excise Tax.
+- Applies to specific goods harmful to health (e.g. tobacco products, energy drinks, carbonated/sweetened drinks, electronic smoking devices and liquids).
+
+Other matters
+- Economic Substance Regulations (ESR) and Country-by-Country Reporting may apply to certain businesses.
+- "Raqeeb" is a whistle-blower programme for tax violations and evasion.
+
+For exact, current rates and rules, consult the Federal Tax Authority and the original decree-laws, or a licensed UAE tax advisor.

@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { consult } from "../services/consultant";
-import { mapCitationsToSources } from "../services/citations";
+import { mapCitationsToSources, sanitizeAnswerText } from "../services/citations";
 import {
   passesModeration,
   isUaeLegalTopic,
@@ -36,9 +36,9 @@ chatRouter.post("/chat", async (req, res) => {
     // RAG-grounded answer (Layer 3 guardrails live in the system instructions)
     const result = await consult(message, conversationId);
 
-    // Layer 4: ensure the disclaimer is always present
-    const answer = ensureDisclaimer(result.answer);
+    // Layer 4: strip local file references, ensure disclaimer, map to official URLs
     const sources = mapCitationsToSources(result.citations);
+    const answer = ensureDisclaimer(sanitizeAnswerText(result.answer));
 
     return res.json({
       answer,

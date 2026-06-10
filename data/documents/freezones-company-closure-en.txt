@@ -1,0 +1,30 @@
+TOPIC: Company closure / deregistration in UAE free zones
+JURISDICTION: Free Zones
+LANGUAGE: en
+OFFICIAL SOURCE: https://u.ae/en/information-and-services/business/doing-business-in-free-zones/closing-a-business-in-a-free-zone-
+NOTE: Official-sourced summary for guidance. Each free zone authority sets its own deregistration process, fees, and notice periods. Verify at the source.
+
+CLOSING A BUSINESS IN A UAE FREE ZONE
+
+Overview
+- Closing a free zone company means cancelling (deregistering / liquidating) the trade licence and all related permits through the Free Zone Authority that issued the licence.
+- "Deregistration" is also called cancellation or liquidation: the legal procedure to formally close the entity and remove it from the commercial registry.
+
+General process
+1. Board / shareholder resolution deciding to close the company, stating the reason for closure.
+2. Appoint a licensed liquidator if required (common for LLCs and certain free zone entities); a liquidation report / final audit report is typically required.
+3. Settle all financial obligations (creditors, landlords, authorities).
+4. Cancel all sponsored employee and residency visas and the establishment card.
+5. Close the corporate bank account.
+6. Obtain clearance / No-Objection Certificates (NOCs) from relevant entities (utilities such as electricity, water and cooling; customs for trading companies; banks; and any regulators such as health authorities where applicable).
+7. Publish a liquidation / closure notice in a local newspaper so creditors can submit claims (notice period commonly around 14-45 days depending on the zone).
+8. Return original documents (trade licence, establishment card, share certificates, formation certificates) and submit the cancellation/deregistration form.
+9. Pay the cancellation fees.
+10. Receive the Certificate of Cancellation (deregistration certificate) confirming closure.
+
+Notes
+- Some developed zones (e.g. DMCC) allow online closure via a member portal.
+- Notice periods can be significant for facilities (for example, in JAFZA, advance notice may be required for offices/warehouses and longer for plots).
+- Free zone deregistration timeframes generally range from about 2 to 6 weeks, depending on the authority.
+
+For exact steps, fees, and notice periods, consult the relevant free zone authority or a licensed liquidator/advisor.

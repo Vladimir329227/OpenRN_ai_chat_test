@@ -110,11 +110,11 @@
         const box = document.createElement("div");
         box.className = "sources";
         box.innerHTML = "<strong>Sources:</strong><br>" + sources.map(function (s) {
-          const label = s.jurisdiction ? s.title + " (" + s.jurisdiction + ")" : s.title;
-          return s.url
-            ? '&bull; <a href="' + s.url + '" target="_blank" rel="noopener">' + label + "</a>"
-            : "&bull; " + label;
-        }).join("<br>");
+          if (!s.url) return "";
+          const meta = s.jurisdiction ? " (" + s.jurisdiction + ")" : "";
+          return '&bull; <a href="' + s.url + '" target="_blank" rel="noopener">' + s.url + "</a>" +
+            (s.title ? '<br><span style="margin-left:1.2em;font-size:12px">' + s.title + meta + "</span>" : "");
+        }).filter(Boolean).join("<br>");
         div.appendChild(box);
       }
 

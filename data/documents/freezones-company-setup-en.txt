@@ -1,0 +1,41 @@
+TOPIC: Company registration in UAE free zones
+JURISDICTION: Federal + Free Zones
+LANGUAGE: en
+OFFICIAL SOURCE: https://www.moet.gov.ae/en/establishing-business-in-free-zones ; https://u.ae/en/information-and-services/business/doing-business-in-free-zones
+NOTE: Official-sourced summary for guidance. Each free zone authority has its own rules, fees, and forms; always confirm with the specific free zone. Verify at the source.
+
+ESTABLISHING A COMPANY IN A UAE FREE ZONE
+
+General framework
+- Free zones are designated economic areas, each managed by its own Free Zone Authority and governed by the laws and regulations of that authority.
+- The federal basis for financial free zones is Federal Law No. 8 of 2004 on Financial Free Zones (e.g. DIFC and ADGM operate their own legal frameworks).
+- Key benefits commonly offered: 100% foreign ownership, full profit repatriation, and simplified setup. Tax treatment depends on the zone and on UAE Corporate Tax rules (some "designated zones" may have specific treatment).
+
+Common legal forms in free zones
+- Free Zone Limited Liability Company (FZ-LLC)
+- Free Zone Company (FZC / FZCO)
+- Free Zone Establishment (FZE - single shareholder)
+(Not every form is offered by every free zone; check the specific authority.)
+
+General steps to set up
+1. Identify the business activity (this determines permitted legal forms and any required approvals).
+2. Choose the legal form.
+3. Reserve a trade name.
+4. Obtain initial approval from the free zone authority (and any additional approvals from relevant UAE government authorities for regulated activities).
+5. Secure office facilities (physical office, or flexi-desk / virtual office where allowed).
+6. Pay registration and licence fees and register the entity.
+7. Receive the trade licence; then open a corporate bank account and apply for employee/residency visas as needed.
+
+Typical documents for registration
+- Completed registration application with full details
+- Board of directors' resolution appointing the manager/director (notarised and attested)
+- Power of attorney for the manager/director (notarised and attested)
+- Memorandum and Articles of Association (notarised and attested)
+- Passport copies and passport-size photographs of shareholders/managers
+
+Examples of free zones by emirate
+- Dubai: DMCC, DIFC, JAFZA, DAFZA, Dubai Internet City, IFZA, Meydan
+- Abu Dhabi: ADGM, KEZAD, Masdar City, twofour54
+- Sharjah and Northern Emirates: SAIF Zone, SHAMS, SPC, Hamriyah (HFZA), RAKEZ, Ajman Free Zone, UAQ FTZ, Fujairah Creative City
+
+For exact requirements, fees, and forms, consult the relevant free zone authority or a licensed UAE business setup advisor.

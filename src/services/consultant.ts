@@ -50,17 +50,29 @@ export async function consult(
  */
 function extractCitations(response: any): FileCitation[] {
   const citations: FileCitation[] = [];
+  const seen = new Set<string>();
+
+  const add = (fileId?: string, filename?: string) => {
+    const key = fileId || filename;
+    if (!key || seen.has(key)) return;
+    seen.add(key);
+    citations.push({ fileId, filename });
+  };
 
   for (const item of response.output ?? []) {
+    if (item.type === "file_search_call") {
+      for (const result of item.results ?? item.search_results ?? []) {
+        add(result.file_id ?? result.fileId, result.filename ?? result.name);
+      }
+      continue;
+    }
+
     if (item.type !== "message") continue;
     for (const content of item.content ?? []) {
       if (content.type !== "output_text") continue;
       for (const annotation of content.annotations ?? []) {
         if (annotation.type === "file_citation") {
-          citations.push({
-            fileId: annotation.file_id,
-            filename: annotation.filename,
-          });
+          add(annotation.file_id, annotation.filename);
         }
       }
     }

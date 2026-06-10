@@ -1,0 +1,27 @@
+TOPIC: Tax residency / tax domicile certificate (registration and renewal)
+JURISDICTION: Federal
+LANGUAGE: en
+OFFICIAL SOURCE: https://u.ae/en/information-and-services/business/obtaining-certificates-and-licences/obtaining-certificates-and-permits ; https://tax.gov.ae/en/
+NOTE: Official-sourced summary for guidance. Eligibility criteria and fees are set by the Federal Tax Authority; confirm at the source.
+
+TAX RESIDENCY CERTIFICATE (TRC) / TAX DOMICILE CERTIFICATE
+
+Purpose
+- The Tax Residency Certificate (also called Tax Domicile Certificate) is issued by the Federal Tax Authority (FTA) to eligible individuals and companies resident in the UAE.
+- It enables the holder to benefit from the UAE's Double Taxation Avoidance Agreements (DTAAs) and to claim that income is treated as earned in the UAE.
+
+Who can apply
+- Individuals who are tax resident in the UAE (typically based on residency/physical presence criteria, e.g. days spent in the UAE and a valid residency visa / place of abode).
+- Companies and certain government and legal entities established in the UAE.
+
+How to apply and renew
+- Applications are submitted online through the Federal Tax Authority portal (EmaraTax / FTA services at https://tax.gov.ae/en/).
+- Typical supporting documents:
+  - For individuals: passport and Emirates ID, residency visa, a tenancy contract / proof of address, bank statements, an entry-and-exit (immigration) report showing days in the UAE, and a salary certificate or proof of income.
+  - For companies: trade licence, Memorandum of Association, proof of authorised signatory, audited financial statements, bank statements, and a tenancy/Ejari contract.
+- The certificate is generally valid for one year and must be renewed by submitting a new application for the relevant period.
+
+Related certificates
+- Tax registration certificate: issued by the FTA to VAT-registered businesses (a Tax Registration Number is issued first, enabling the business to charge VAT and file returns).
+
+For exact eligibility, documents, fees, and processing times, consult the Federal Tax Authority or a licensed UAE tax advisor.

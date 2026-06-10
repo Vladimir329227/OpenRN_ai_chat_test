@@ -8,6 +8,7 @@ export interface DocumentMeta {
   url: string;
   jurisdiction?: string;
   language?: string;
+  topic?: string;
   fileId?: string;
 }
 
@@ -36,29 +37,79 @@ export function invalidateDocumentsCache(): void {
   cache = null;
 }
 
+function normalizeFilename(name: string): string {
+  return path.basename(name).toLowerCase();
+}
+
+function buildDocLookups(docs: DocumentMeta[]) {
+  const byFileId = new Map<string, DocumentMeta>();
+  const byFilename = new Map<string, DocumentMeta>();
+
+  for (const doc of docs) {
+    if (doc.fileId) byFileId.set(doc.fileId, doc);
+    if (doc.filename) byFilename.set(normalizeFilename(doc.filename), doc);
+  }
+
+  return { byFileId, byFilename };
+}
+
+function resolveDocument(
+  citation: FileCitation,
+  lookups: ReturnType<typeof buildDocLookups>
+): DocumentMeta | undefined {
+  if (citation.fileId) {
+    const byId = lookups.byFileId.get(citation.fileId);
+    if (byId) return byId;
+  }
+  if (citation.filename) {
+    const byName = lookups.byFilename.get(normalizeFilename(citation.filename));
+    if (byName) return byName;
+  }
+  return undefined;
+}
+
+function isOfficialUrl(url: string | undefined): url is string {
+  return Boolean(url && /^https?:\/\//i.test(url));
+}
+
 /**
- * Maps file_citation annotations returned by file_search to source links
- * defined in data/documents.json, de-duplicating by URL/filename.
+ * Removes inline file_search citation markers and local .txt filenames that the
+ * model sometimes embeds in the answer text.
+ */
+export function sanitizeAnswerText(answer: string, docs: DocumentMeta[] = loadDocuments()): string {
+  let text = answer
+    .replace(/【\d+:\d+†[^】]+】/g, "")
+    .replace(/\[\d+:\d+†[^\]]+\]/g, "")
+    .replace(/\(\s*file-[A-Za-z0-9_-]+\s*\)/g, "");
+
+  for (const doc of docs) {
+    if (!doc.filename) continue;
+    const escaped = doc.filename.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    text = text.replace(new RegExp(escaped, "gi"), doc.title);
+  }
+
+  return text.replace(/\n{3,}/g, "\n\n").trim();
+}
+
+/**
+ * Maps file_citation annotations returned by file_search to official source links
+ * defined in data/documents.json. Local filenames are never exposed to the client.
  */
 export function mapCitationsToSources(citations: FileCitation[]): Source[] {
   const docs = loadDocuments();
+  const lookups = buildDocLookups(docs);
   const seen = new Set<string>();
   const sources: Source[] = [];
 
   for (const citation of citations) {
-    const doc =
-      (citation.fileId && docs.find((d) => d.fileId === citation.fileId)) ||
-      (citation.filename && docs.find((d) => d.filename === citation.filename)) ||
-      undefined;
+    const doc = resolveDocument(citation, lookups);
+    if (!doc || !isOfficialUrl(doc.url) || seen.has(doc.url)) continue;
 
-    const key = doc?.url || citation.fileId || citation.filename;
-    if (!key || seen.has(key)) continue;
-    seen.add(key);
-
+    seen.add(doc.url);
     sources.push({
-      title: doc?.title || citation.filename || "Source document",
-      url: doc?.url || "",
-      jurisdiction: doc?.jurisdiction,
+      title: doc.title,
+      url: doc.url,
+      jurisdiction: doc.jurisdiction,
     });
   }
 

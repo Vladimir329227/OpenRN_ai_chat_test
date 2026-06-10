@@ -50,6 +50,10 @@ async function main(): Promise<void> {
   console.log("1) Uploading documents to the File API:");
   const fileIds: string[] = [];
   for (const doc of docs) {
+    if (doc.fileId) {
+      console.log(`  - SKIP "${doc.filename}" (already uploaded: ${doc.fileId})`);
+      continue;
+    }
     const fileId = await uploadDocument(doc);
     if (fileId) {
       doc.fileId = fileId;
@@ -58,11 +62,11 @@ async function main(): Promise<void> {
   }
 
   if (fileIds.length === 0) {
-    console.error(
-      "\nNo files were uploaded. Place the documents listed in data/documents.json " +
-        "into the data/documents/ folder and re-run."
+    console.log(
+      "\nNothing new to upload: every listed document is either already uploaded " +
+        "(has a fileId) or its file is missing from data/documents/."
     );
-    process.exit(1);
+    return;
   }
 
   console.log("\n2) Creating / reusing the Vector Store:");
