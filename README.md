@@ -116,6 +116,35 @@ Response:
 Pass the returned `conversationId` back on the next request to keep conversation context
 (it maps to the Responses API `previous_response_id`).
 
+## Demo UI (public/index.html)
+
+The demo page is a self-contained client. Notable features:
+
+- Sign-in modal on first visit: Continue with Google, Continue with email, or
+  Continue without an account (guest). The choice is saved in `localStorage`; use the
+  user card (bottom-left) to sign out.
+- Conversation history ("Recents") is stored client-side in `localStorage`, namespaced
+  per signed-in email (guests share a `guest` bucket). Click an item to reopen it, or the
+  "x" to delete it. For production, move this to a backend database keyed to the user.
+- Google sign-in: set `GOOGLE_CLIENT_ID` near the top of the `<script>` in
+  `public/index.html` to your OAuth Web Client ID from the Google Cloud Console. Without it,
+  the Google button shows a hint and you can use email/guest. The demo decodes the Google
+  JWT client-side; for production, verify the token on the server.
+
+### Prefilled question via GET request
+
+You can deep-link a question into the chat using a query parameter. After the user has
+chosen how to sign in, the question is placed in the composer and sent automatically:
+
+```
+http://localhost:3000/?q=What%20are%20the%20standard%20working%20hours%20under%20UAE%20labour%20law%3F
+```
+
+- `q` (or `question`): the text to ask.
+- `send=0`: optional, only prefills the input without auto-sending, e.g. `?q=...&send=0`.
+
+The URL is cleaned after reading so a page refresh does not resend the question.
+
 ## Cost notes
 
 OpenAI is usage-based (no subscription). Main cost drivers: model tokens, the topic
