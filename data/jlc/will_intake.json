@@ -1,0 +1,43 @@
+{
+  "id": "will_questionnaire",
+  "title": "UAE Will / estate planning intake",
+  "handoffMessage": "A qualified lawyer will take over your matter shortly. To prepare their review, please answer a few questions first.",
+  "completeMessage": "Thank you. Your answers have been collected and will be passed to a qualified lawyer for review.",
+  "steps": [
+    {
+      "id": "client_info",
+      "prompt": "Please share your details (and your spouse/partner if a Mirror Will): full name, date of birth, nationality, country of domicile, religion, phone, email, address, sex, and marital status.",
+      "fields": ["surname", "firstName", "birthdate", "nationality", "countryOfDomicile", "religion", "phone", "email", "address", "sex", "maritalStatus"]
+    },
+    {
+      "id": "children",
+      "prompt": "Do you have children? If yes, for each child please provide full name, date of birth, and nationality. If none, say none.",
+      "fields": ["children"]
+    },
+    {
+      "id": "executors",
+      "prompt": "Who should be your executors/trustees? Please list primary and alternative appointments (full name, DOB, nationality, relationship). It is recommended to appoint a primary executor and two alternatives.",
+      "fields": ["executors"]
+    },
+    {
+      "id": "specific_bequests",
+      "prompt": "Are there any specific gifts/bequests (particular assets to particular people)? If yes, describe each gift and the beneficiary (name, DOB, nationality, relationship). If none, say none.",
+      "fields": ["specificBequests"]
+    },
+    {
+      "id": "estate_distribution",
+      "prompt": "How should the remainder of your estate be distributed? List beneficiaries with relationship, percentage share, and age to inherit if relevant.",
+      "fields": ["estateDistribution"]
+    },
+    {
+      "id": "guardians",
+      "prompt": "If you have children under 21, who should be interim and permanent guardians (name, DOB, nationality, relationship, and alternatives)? If not applicable, say N/A.",
+      "fields": ["interimGuardians", "permanentGuardians"]
+    },
+    {
+      "id": "services_documents",
+      "prompt": "Which services do you need (Single/Mirror UAE Will, Home Country Will, Offshore Will, POA, Hiba if Abu Dhabi, attestations)? Which documents can you provide (passport copies, Emirates ID, title deeds, proof of address)?",
+      "fields": ["servicesRequired", "documentsAvailable"]
+    }
+  ]
+}

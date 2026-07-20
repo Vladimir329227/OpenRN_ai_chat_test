@@ -90,6 +90,15 @@
     .nav-item:hover { background: var(--panel); color: var(--text); }
     .nav-item svg { width: 18px; height: 18px; flex-shrink: 0; }
 
+    .sidebar-content { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+    .panel-chat, .panel-files { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+    .panel-files { display: none; }
+    body.files-mode .panel-chat { display: none; }
+    body.files-mode .panel-files { display: flex; }
+    body.files-mode .nav-item[data-panel="files"] {
+      background: var(--gold-soft); color: var(--gold-2);
+    }
+
     .recents { display: flex; flex-direction: column; gap: 4px; flex: 1; min-height: 0; }
     .recents-head {
       display: flex; align-items: center; justify-content: space-between;
@@ -353,6 +362,150 @@
     .gate-actions .g-start:hover { filter: brightness(1.05); }
     body.guest-locked .composer { opacity: .55; pointer-events: none; }
 
+    /* ---------- Attachments ---------- */
+    .attach {
+      width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--panel-2);
+      color: var(--muted); cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .attach:hover { color: var(--text); }
+    body.guest .attach { display: none; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .chip {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 10px; padding: 6px 8px 6px 10px; font-size: 12.5px; color: var(--text);
+      max-width: 240px;
+    }
+    .chip .chip-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .chip .chip-icon { color: var(--gold); flex-shrink: 0; display: inline-flex; }
+    .chip .chip-x { border: none; background: none; color: var(--muted); cursor: pointer; font-size: 14px; padding: 0 2px; }
+    .chip .chip-x:hover { color: #e06a6a; }
+    .chip.uploading { opacity: .6; }
+    .msg-attachments { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .msg-attachments .att {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 12px;
+      color: var(--muted); background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 8px; padding: 4px 8px;
+    }
+
+    /* ---------- File explorer (VS Code-style sidebar) ---------- */
+    .explorer {
+      display: flex; flex-direction: column; flex: 1; min-height: 0;
+      border: 1px solid var(--border); border-radius: 12px;
+      background: var(--panel-2); overflow: hidden;
+    }
+    .explorer-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 12px; border-bottom: 1px solid var(--border);
+      background: rgba(0,0,0,.12);
+    }
+    .explorer-title {
+      font-size: 11px; font-weight: 700; letter-spacing: .08em;
+      text-transform: uppercase; color: var(--muted);
+    }
+    .explorer-actions { display: flex; gap: 2px; }
+    .explorer-actions .icon-btn { padding: 5px; border-radius: 6px; }
+    .explorer-actions .icon-btn:hover { color: var(--gold-2); background: var(--gold-soft); }
+    .explorer-section {
+      padding: 8px 10px 6px; font-size: 11px; font-weight: 600;
+      letter-spacing: .04em; text-transform: uppercase; color: var(--muted-2);
+      display: flex; align-items: center; gap: 6px;
+    }
+    .explorer-section::before {
+      content: ""; width: 4px; height: 4px; border-radius: 1px;
+      background: var(--gold); opacity: .7;
+    }
+    .explorer-list {
+      flex: 1; overflow-y: auto; padding: 2px 6px 8px;
+      display: flex; flex-direction: column; gap: 1px;
+    }
+    .explorer-empty {
+      padding: 24px 14px; text-align: center; font-size: 12px;
+      color: var(--muted-2); line-height: 1.55;
+    }
+    .explorer-empty strong { display: block; color: var(--muted); font-size: 13px; margin-bottom: 6px; font-weight: 600; }
+    .explorer-item {
+      display: flex; align-items: center; gap: 8px;
+      padding: 7px 8px; border-radius: 8px; cursor: pointer;
+      font-size: 13px; color: var(--text); position: relative;
+      border: 1px solid transparent;
+    }
+    .explorer-item:hover {
+      background: var(--panel); border-color: var(--border);
+    }
+    .explorer-item.selected {
+      background: var(--gold-soft); border-color: rgba(230,171,87,.22);
+    }
+    .explorer-item .exp-icon {
+      width: 22px; height: 22px; flex-shrink: 0; border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold);
+    }
+    .explorer-item .exp-icon.image { color: #7eb8da; }
+    .explorer-item .exp-meta { flex: 1; min-width: 0; }
+    .explorer-item .exp-name {
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      font-size: 13px; line-height: 1.3;
+    }
+    .explorer-item .exp-sub {
+      font-size: 10.5px; color: var(--muted-2); margin-top: 1px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .explorer-item .exp-actions {
+      display: flex; gap: 2px; opacity: 0; flex-shrink: 0;
+    }
+    .explorer-item:hover .exp-actions { opacity: 1; }
+    .explorer-item .exp-actions button {
+      width: 26px; height: 26px; padding: 0; border: none; border-radius: 6px;
+      background: none; color: var(--muted); cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .explorer-item .exp-actions button:hover { background: var(--card); color: var(--text); }
+    .explorer-item .exp-actions .exp-del:hover { color: #e06a6a; background: rgba(224,106,106,.12); }
+    .explorer-item .exp-actions .exp-attach:hover { color: var(--gold-2); background: var(--gold-soft); }
+    .explorer-drop {
+      margin: 8px 10px 10px; padding: 14px 10px; border-radius: 10px;
+      border: 1px dashed rgba(230,171,87,.28); background: rgba(230,171,87,.04);
+      text-align: center; font-size: 11.5px; color: var(--muted); cursor: pointer;
+      transition: border-color .15s, background .15s;
+    }
+    .explorer-drop:hover, .explorer-drop.dragover {
+      border-color: rgba(230,171,87,.55); background: rgba(230,171,87,.08); color: var(--text);
+    }
+    .explorer-drop svg { display: block; margin: 0 auto 6px; color: var(--gold); opacity: .85; }
+    body.guest .explorer-drop { display: none; }
+
+    /* ---------- Viewer modal ---------- */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 90;
+      background: rgba(5, 8, 13, 0.66); backdrop-filter: blur(3px);
+      display: flex; align-items: center; justify-content: center; padding: 24px;
+    }
+    .modal-overlay[hidden] { display: none; }
+    .modal {
+      width: 100%; max-width: 720px; max-height: 82vh; display: flex; flex-direction: column;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+      box-shadow: 0 24px 70px rgba(0,0,0,.55); overflow: hidden;
+    }
+    .modal-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 20px; border-bottom: 1px solid var(--border);
+    }
+    .modal-head h3 { margin: 0; font-size: 16px; }
+    .modal-body { padding: 16px 20px; overflow-y: auto; }
+    .modal-x { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 20px; }
+    .modal-x:hover { color: var(--text); }
+    .upload-btn {
+      display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+      padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      color: #1a1206; background: linear-gradient(135deg, var(--gold-2), var(--gold)); border: none;
+    }
+    .viewer-frame { width: 100%; height: 64vh; border: none; border-radius: 10px; background: #fff; }
+    .viewer-img { max-width: 100%; max-height: 64vh; display: block; margin: 0 auto; border-radius: 10px; }
+    .viewer-text { white-space: pre-wrap; font-size: 13px; line-height: 1.6; color: var(--text); }
+
     ::-webkit-scrollbar { width: 8px; }
     ::-webkit-scrollbar-thumb { background: #1f2a3a; border-radius: 8px; }
     ::-webkit-scrollbar-track { background: transparent; }
@@ -394,14 +547,46 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
         Support
       </div>
+      <div class="nav-item" id="filesNav" data-panel="files">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h6l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+        Files
+      </div>
     </nav>
 
-    <div class="recents">
-      <div class="recents-head">
-        <span>Recents</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 15l-6-6-6 6"/></svg>
+    <div class="sidebar-content">
+      <div class="panel-chat" id="panelChat">
+        <div class="recents">
+          <div class="recents-head">
+            <span>Recents</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 15l-6-6-6 6"/></svg>
+          </div>
+          <div class="recents-list" id="recentsList"></div>
+        </div>
       </div>
-      <div class="recents-list" id="recentsList"></div>
+
+      <div class="panel-files" id="panelFiles">
+        <div class="explorer">
+          <div class="explorer-head">
+            <span class="explorer-title">Explorer</span>
+            <div class="explorer-actions">
+              <button class="icon-btn" id="explorerUpload" title="Upload file">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 19V6M5 12l7-7 7 7"/></svg>
+              </button>
+              <button class="icon-btn" id="explorerRefresh" title="Refresh">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M3 3v5h5"/><path d="M3.05 13A9 9 0 1 0 6 5.3L3 8"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="explorer-section">My Files</div>
+          <div class="explorer-list" id="explorerList">
+            <div class="explorer-empty"><strong>No files yet</strong>Upload documents or images to use in chat.</div>
+          </div>
+          <div class="explorer-drop" id="explorerDrop">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            Drop files here or click to upload
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="promo-card">
@@ -445,8 +630,14 @@
           <button class="g-start" id="gateStart">Get Started For Free</button>
         </div>
       </div>
+      <div class="chips" id="chips"></div>
       <form class="composer" id="form">
         <button type="button" class="plus" title="New question" id="plusBtn">+</button>
+        <button type="button" class="attach" title="Attach a file" id="attachBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21.44 11.05l-9.19 9.19a5 5 0 0 1-7.07-7.07l9.19-9.19a3 3 0 0 1 4.24 4.24l-9.2 9.19a1 1 0 0 1-1.41-1.41l8.49-8.49"/></svg>
+        </button>
+        <input type="file" id="fileInput" multiple hidden
+          accept="image/png,image/jpeg,image/webp,image/gif,application/pdf,text/plain,text/markdown,.txt,.md,.doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
         <textarea id="message" rows="1" placeholder="Ask any legal question" autofocus></textarea>
         <button class="send" id="send" type="submit">
           Send
@@ -496,6 +687,17 @@
     </div>
   </div>
 
+  <!-- Viewer modal -->
+  <div class="modal-overlay" id="viewerOverlay" hidden>
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="viewerTitle">File</h3>
+        <button class="modal-x" id="viewerClose">&times;</button>
+      </div>
+      <div class="modal-body" id="viewerBody"></div>
+    </div>
+  </div>
+
   <script>
     // ============================================================
     // Configuration
@@ -512,6 +714,12 @@
     function loadToken() { return localStorage.getItem(TOKEN_KEY) || ""; }
     function saveToken(t) { if (t) localStorage.setItem(TOKEN_KEY, t); }
     function clearToken() { localStorage.removeItem(TOKEN_KEY); }
+    function authHeaders(extra) {
+      const h = extra || {};
+      const t = loadToken();
+      if (t) h["Authorization"] = "Bearer " + t;
+      return h;
+    }
     function chatsKey(user) {
       const id = (user && user.email) ? user.email : "guest";
       return "openrn_chats_" + id;
@@ -535,6 +743,7 @@
     let activeChatId = null;
     let conversationId = null;       // OpenAI previous_response_id for the active chat
     let pendingQuery = null;         // from ?q=
+    let attachments = [];            // pending attachments for the next message: { id, filename, kind, uploading }
 
     // DOM
     const chat = document.getElementById("chat");
@@ -579,12 +788,24 @@
     // ============================================================
     const aiAvatar = '<div class="avatar-ai"><span class="ai-badge">AI</span></div>';
 
-    function appendUser(text) {
+    function appendUser(text, atts) {
       const turn = document.createElement("div");
       turn.className = "turn row-user";
       const b = document.createElement("div");
       b.className = "bubble-user";
       b.textContent = text;
+      if (atts && atts.length) {
+        const box = document.createElement("div");
+        box.className = "msg-attachments";
+        atts.forEach(function (a) {
+          const el = document.createElement("span");
+          el.className = "att";
+          el.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M21.44 11.05l-9.19 9.19a5 5 0 0 1-7.07-7.07l9.19-9.19a3 3 0 0 1 4.24 4.24l-9.2 9.19a1 1 0 0 1-1.41-1.41l8.49-8.49"/></svg>';
+          el.appendChild(document.createTextNode(" " + a.filename));
+          box.appendChild(el);
+        });
+        b.appendChild(box);
+      }
       turn.appendChild(b);
       chat.appendChild(turn);
     }
@@ -613,8 +834,10 @@
       sources.forEach(function (s) {
         if (!s.url) return;
         const meta = s.jurisdiction ? " (" + escapeHtml(s.jurisdiction) + ")" : "";
-        html += '<div class="src-row"><a href="' + s.url + '" target="_blank" rel="noopener">' + escapeHtml(s.url) + "</a>";
-        if (s.title) html += '<div class="src-sub">' + escapeHtml(s.title) + meta + "</div>";
+        const label = s.title ? escapeHtml(s.title) : escapeHtml(s.url);
+        html += '<div class="src-row"><a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener">' + label + "</a>";
+        if (s.title) html += '<div class="src-sub">' + escapeHtml(s.url) + meta + "</div>";
+        else if (meta) html += '<div class="src-sub">' + meta.trim() + "</div>";
         html += "</div>";
       });
       box.innerHTML = html;
@@ -636,6 +859,7 @@
       chat.appendChild(empty);
       showEmpty(true);
       input.value = ""; autosize(); refreshSend(); input.focus();
+      if (typeof clearAttachments === "function") clearAttachments();
       renderRecents();
     }
 
@@ -647,7 +871,7 @@
       chat.innerHTML = "";
       showEmpty(false);
       c.messages.forEach(function (m) {
-        if (m.role === "user") appendUser(m.text);
+        if (m.role === "user") appendUser(m.text, m.attachments);
         else appendAI(m.text, m.sources, m.refused, false);
       });
       renderRecents();
@@ -655,7 +879,7 @@
       else scrollToEnd();
     }
 
-    function persistTurn(userText, aiText, sources, refused) {
+    function persistTurn(userText, aiText, sources, refused, atts) {
       let c = getActiveChat();
       if (!c) {
         c = {
@@ -668,7 +892,7 @@
         activeChatId = c.id;
       }
       c.conversationId = conversationId;
-      c.messages.push({ role: "user", text: userText });
+      c.messages.push({ role: "user", text: userText, attachments: atts || [] });
       c.messages.push({ role: "ai", text: aiText, sources: sources || [], refused: !!refused });
       // move to top
       chats = [c].concat(chats.filter(x => x.id !== c.id));
@@ -712,18 +936,269 @@
       if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); }
     });
 
-    document.getElementById("newChat").onclick = newChat;
+    document.getElementById("newChat").onclick = function () {
+      setFilesMode(false);
+      newChat();
+    };
     document.getElementById("plusBtn").onclick = function () { input.value = ""; autosize(); refreshSend(); input.focus(); };
+
+    document.querySelectorAll(".nav-item:not([data-panel='files'])").forEach(function (el) {
+      el.onclick = function () { setFilesMode(false); };
+    });
+
+    // ============================================================
+    // Attachments + file catalog
+    // ============================================================
+    const chipsEl = document.getElementById("chips");
+    const fileInput = document.getElementById("fileInput");
+    let tmpSeq = 0;
+
+    function formatSize(bytes) {
+      if (bytes < 1024) return bytes + " B";
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(0) + " KB";
+      return (bytes / 1024 / 1024).toFixed(1) + " MB";
+    }
+    function fileIconSvg(kind) {
+      if (kind === "image") {
+        return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>';
+      }
+      return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>';
+    }
+    function renderChips() {
+      chipsEl.innerHTML = "";
+      attachments.forEach(function (a) {
+        const el = document.createElement("div");
+        el.className = "chip" + (a.uploading ? " uploading" : "");
+        el.innerHTML = '<span class="chip-icon">' + fileIconSvg() + '</span>' +
+          '<span class="chip-name"></span>' +
+          (a.uploading ? '<span style="font-size:11px;color:var(--muted)">…</span>'
+                       : '<button class="chip-x" title="Remove">&times;</button>');
+        el.querySelector(".chip-name").textContent = a.filename;
+        const x = el.querySelector(".chip-x");
+        if (x) x.onclick = function () { removeAttachment(a.tmpId); };
+        chipsEl.appendChild(el);
+      });
+    }
+    function removeAttachment(tmpId) {
+      attachments = attachments.filter(function (a) { return a.tmpId !== tmpId; });
+      renderChips();
+    }
+    function clearAttachments() { attachments = []; renderChips(); }
+
+    async function uploadFile(file) {
+      const fd = new FormData();
+      fd.append("file", file);
+      const res = await fetch("/api/files", { method: "POST", headers: authHeaders(), body: fd });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Upload failed");
+      return data.file;
+    }
+
+    function requireLogin() {
+      if (isGuest()) { openAuth(); return false; }
+      return true;
+    }
+
+    async function uploadFilesFromList(files) {
+      if (!requireLogin()) return;
+      for (const file of files) {
+        const tmpId = "t" + (++tmpSeq);
+        const entry = { tmpId: tmpId, filename: file.name, uploading: true };
+        attachments.push(entry);
+        renderChips();
+        try {
+          const stored = await uploadFile(file);
+          entry.id = stored.id;
+          entry.kind = stored.kind;
+          entry.uploading = false;
+        } catch (err) {
+          alert("Upload failed: " + err.message);
+          removeAttachment(tmpId);
+          continue;
+        }
+        renderChips();
+      }
+      if (document.body.classList.contains("files-mode")) loadExplorer();
+    }
+
+    document.getElementById("attachBtn").onclick = function () {
+      if (!requireLogin()) return;
+      fileInput.value = "";
+      fileInput.click();
+    };
+    fileInput.addEventListener("change", async function () {
+      const files = Array.from(fileInput.files || []);
+      if (!files.length) return;
+      await uploadFilesFromList(files);
+    });
+
+    // ----- File explorer (sidebar) -----
+    const explorerList = document.getElementById("explorerList");
+    let explorerFiles = [];
+    let selectedFileId = null;
+
+    function setFilesMode(on) {
+      document.body.classList.toggle("files-mode", on);
+      if (on) loadExplorer();
+    }
+
+    async function loadExplorer() {
+      if (isGuest()) {
+        explorerList.innerHTML = '<div class="explorer-empty"><strong>Sign in required</strong>Log in to upload and manage your files.</div>';
+        return;
+      }
+      explorerList.innerHTML = '<div class="explorer-empty">Loading…</div>';
+      try {
+        const res = await fetch("/api/files", { headers: authHeaders() });
+        const data = await res.json();
+        explorerFiles = data.files || [];
+        renderExplorer(explorerFiles);
+      } catch (err) {
+        explorerList.innerHTML = '<div class="explorer-empty"><strong>Failed to load</strong>Could not fetch your files.</div>';
+      }
+    }
+
+    function renderExplorer(files) {
+      if (!files.length) {
+        explorerList.innerHTML = '<div class="explorer-empty"><strong>No files yet</strong>Upload documents or images to use in chat.</div>';
+        return;
+      }
+      explorerList.innerHTML = "";
+      files.forEach(function (f) {
+        const item = document.createElement("div");
+        item.className = "explorer-item" + (f.id === selectedFileId ? " selected" : "");
+        item.dataset.id = f.id;
+        const sub = (f.kind === "image" ? "Image" : "Document") + " · " + formatSize(f.size) +
+          (f.indexed ? " · indexed" : "");
+        item.innerHTML =
+          '<div class="exp-icon' + (f.kind === "image" ? " image" : "") + '">' + fileIconSvg(f.kind) + '</div>' +
+          '<div class="exp-meta"><div class="exp-name"></div><div class="exp-sub"></div></div>' +
+          '<div class="exp-actions">' +
+            '<button class="exp-attach" title="Attach to message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M21.44 11.05l-9.19 9.19a5 5 0 0 1-7.07-7.07l9.19-9.19a3 3 0 0 1 4.24 4.24l-9.2 9.19a1 1 0 0 1-1.41-1.41l8.49-8.49"/></svg></button>' +
+            '<button class="exp-del" title="Delete"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg></button>' +
+          '</div>';
+        item.querySelector(".exp-name").textContent = f.filename;
+        item.querySelector(".exp-name").title = f.filename;
+        item.querySelector(".exp-sub").textContent = sub;
+        item.onclick = function (e) {
+          if (e.target.closest(".exp-actions")) return;
+          selectedFileId = f.id;
+          renderExplorer(explorerFiles);
+          openViewer(f);
+        };
+        item.querySelector(".exp-attach").onclick = function (e) {
+          e.stopPropagation();
+          attachExistingFile(f);
+        };
+        item.querySelector(".exp-del").onclick = function (e) {
+          e.stopPropagation();
+          deleteFile(f, item);
+        };
+        explorerList.appendChild(item);
+      });
+    }
+
+    function attachExistingFile(f) {
+      if (attachments.some(function (a) { return a.id === f.id; })) return;
+      attachments.push({ tmpId: "t" + (++tmpSeq), id: f.id, filename: f.filename, kind: f.kind, uploading: false });
+      renderChips();
+      input.focus();
+    }
+
+    async function deleteFile(f, itemEl) {
+      if (!confirm('Delete "' + f.filename + '"?')) return;
+      try {
+        const res = await fetch("/api/files/" + encodeURIComponent(f.id), { method: "DELETE", headers: authHeaders() });
+        if (!res.ok) { const d = await res.json(); throw new Error(d.error || "Delete failed"); }
+        explorerFiles = explorerFiles.filter(function (x) { return x.id !== f.id; });
+        if (selectedFileId === f.id) selectedFileId = null;
+        attachments = attachments.filter(function (a) { return a.id !== f.id; });
+        renderChips();
+        renderExplorer(explorerFiles);
+      } catch (err) { alert("Delete failed: " + err.message); }
+    }
+
+    document.getElementById("filesNav").onclick = function () {
+      if (!requireLogin()) return;
+      setFilesMode(!document.body.classList.contains("files-mode"));
+    };
+    document.getElementById("explorerUpload").onclick = function () {
+      if (!requireLogin()) return;
+      fileInput.value = "";
+      fileInput.click();
+    };
+    document.getElementById("explorerRefresh").onclick = function () { loadExplorer(); };
+
+    const explorerDrop = document.getElementById("explorerDrop");
+    explorerDrop.onclick = function () {
+      if (!requireLogin()) return;
+      fileInput.value = "";
+      fileInput.click();
+    };
+    explorerDrop.addEventListener("dragover", function (e) {
+      e.preventDefault();
+      explorerDrop.classList.add("dragover");
+    });
+    explorerDrop.addEventListener("dragleave", function () {
+      explorerDrop.classList.remove("dragover");
+    });
+    explorerDrop.addEventListener("drop", async function (e) {
+      e.preventDefault();
+      explorerDrop.classList.remove("dragover");
+      const files = Array.from(e.dataTransfer.files || []);
+      if (files.length) await uploadFilesFromList(files);
+    });
+
+    // ----- Viewer -----
+    const viewerOverlay = document.getElementById("viewerOverlay");
+    const viewerBody = document.getElementById("viewerBody");
+    const viewerTitle = document.getElementById("viewerTitle");
+
+    async function openViewer(f) {
+      viewerTitle.textContent = f.filename;
+      viewerBody.innerHTML = '<div class="explorer-empty">Loading…</div>';
+      viewerOverlay.hidden = false;
+      try {
+        const res = await fetch("/api/files/" + encodeURIComponent(f.id) + "/content", { headers: authHeaders() });
+        if (!res.ok) throw new Error("Failed to load");
+        const blob = await res.blob();
+        const url = URL.createObjectURL(blob);
+        viewerBody.innerHTML = "";
+        if (f.kind === "image") {
+          const img = document.createElement("img");
+          img.className = "viewer-img"; img.src = url; viewerBody.appendChild(img);
+        } else if (f.mime === "application/pdf") {
+          const frame = document.createElement("iframe");
+          frame.className = "viewer-frame"; frame.src = url; viewerBody.appendChild(frame);
+        } else if (f.mime === "text/plain" || f.mime === "text/markdown") {
+          const text = await blob.text();
+          const pre = document.createElement("div");
+          pre.className = "viewer-text"; pre.textContent = text; viewerBody.appendChild(pre);
+        } else {
+          const a = document.createElement("a");
+          a.href = url; a.download = f.filename; a.className = "upload-btn";
+          a.textContent = "Download " + f.filename; viewerBody.appendChild(a);
+        }
+      } catch (err) {
+        viewerBody.innerHTML = '<div class="explorer-empty">Failed to load file.</div>';
+      }
+    }
+    document.getElementById("viewerClose").onclick = function () { viewerOverlay.hidden = true; };
 
     form.addEventListener("submit", async function (e) {
       e.preventDefault();
       if (document.body.classList.contains("guest-locked")) { openAuth(); return; }
       const message = input.value.trim();
       if (!message) return;
+      if (attachments.some(function (a) { return a.uploading; })) { return; } // wait for uploads
+
+      const sentAtts = attachments.slice();
+      const attIds = sentAtts.map(function (a) { return a.id; }).filter(Boolean);
 
       showEmpty(false);
-      appendUser(message);
+      appendUser(message, sentAtts);
       input.value = ""; autosize(); refreshSend();
+      clearAttachments();
       sendBtn.disabled = true;
       const answerEl = appendAI("", null, false, true);
       scrollToEnd();
@@ -731,8 +1206,8 @@
       try {
         const res = await fetch("/api/chat", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ message: message, conversationId: conversationId }),
+          headers: authHeaders({ "Content-Type": "application/json" }),
+          body: JSON.stringify({ message: message, conversationId: conversationId, attachments: attIds }),
         });
         const data = await res.json();
         answerEl.classList.remove("pending");
@@ -743,7 +1218,7 @@
           if (data.refused) answerEl.classList.add("refused");
           answerEl.innerHTML = renderAnswer(data.answer);
           if (data.sources && data.sources.length) renderSources(answerEl.parentNode, data.sources);
-          persistTurn(message, data.answer, data.sources, data.refused);
+          persistTurn(message, data.answer, data.sources, data.refused, sentAtts);
         }
       } catch (err) {
         answerEl.classList.remove("pending");
@@ -842,8 +1317,10 @@
       chat.innerHTML = "";
       chat.appendChild(empty);
       showEmpty(true);
+      clearAttachments();
       renderRecents();
       closeAuth();
+      if (!isGuest()) loadExplorer();
       runPendingQuery();
       input.focus();
     }
@@ -857,12 +1334,22 @@
       document.getElementById("authEmail").hidden = true;
       document.getElementById("authChoice").hidden = false;
     };
-    document.getElementById("emailForm").addEventListener("submit", function (e) {
+    document.getElementById("emailForm").addEventListener("submit", async function (e) {
       e.preventDefault();
       const email = document.getElementById("emailAddr").value.trim();
       if (!email) return;
-      const name = email.split("@")[0];
-      finishAuth({ name: name, email: email, picture: "", type: "email" });
+      try {
+        const res = await fetch("/api/auth/email", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: email })
+        });
+        const data = await res.json();
+        if (!res.ok) { alert(data.error || "Sign-in failed."); return; }
+        finishAuth(data.user, data.token);
+      } catch (err) {
+        alert("Sign-in failed: " + err.message);
+      }
     });
 
     // Guest flow
@@ -973,6 +1460,7 @@
         renderUser();
         chats = loadChats();
         renderRecents();
+        if (!isGuest()) loadExplorer();
         closeAuth();
         runPendingQuery();
       } else {

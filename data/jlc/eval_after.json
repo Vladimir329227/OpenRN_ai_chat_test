@@ -1,0 +1,152 @@
+[
+  {
+    "id": "A1",
+    "question": "Which UAE Wills do you register, and which one is the right choice for me?",
+    "gold": "We assist clients with the preparation and registration of Wills through the appropriate UAE\nauthorities, including Dubai Courts, Abu Dhabi Judicial Department (ADJD) and the DIFC\nCourts Will Service. The most suitable Will depends on several factors, including your\nnationality, religion, family circumstances, the location and nature of your assets, and your\noverall estate planning objectives.",
+    "answer": "We can help you prepare and register Wills through authorities like Dubai Courts, Abu Dhabi Judicial Department (ADJD), and the DIFC Courts Wills Service. Choosing the right Will depends on factors such as your nationality, religion, family situation, the location and type of your assets, and your estate planning goals.\n\nThis is general information and not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 9,
+    "judgeNote": "The AI answer closely aligns with the gold standard but lacks explicit mention of 'preparation and registration of Wills'."
+  },
+  {
+    "id": "A5",
+    "question": "Do both spouses need separate Wills?",
+    "gold": "Yes. A Will is a personal legal document and each individual must have their own Will.\nHowever, spouses with similar estate planning objectives may choose to prepare Mirror Wills.\nMirror Wills are often a practical and cost-effective option for married couples.",
+    "answer": "Yes, each spouse needs to have their own Will, as it's a personal legal document. However, if their estate planning goals are similar, they might opt for Mirror Wills. This can be a practical and cost-effective solution for couples.\n\nThis response is for general informational purposes and is not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 10,
+    "judgeNote": "The AI answer accurately reflects the key points of the gold-standard response."
+  },
+  {
+    "id": "A9",
+    "question": "Can I appoint different guardians for different children?",
+    "gold": "Yes. Subject to your family circumstances, you may appoint different guardians for different\nchildren if you believe this is in their best interests.",
+    "answer": "Yes, you can appoint different guardians for each child if you believe it's in their best interests, depending on your family circumstances.\n\n*Disclaimer: This is general information and not legal advice.*",
+    "refused": false,
+    "route": "typical",
+    "score": 10,
+    "judgeNote": "The AI answer accurately reflects the key facts of the gold answer."
+  },
+  {
+    "id": "A13",
+    "question": "What happens if someone dies without a Will in the UAE?",
+    "gold": "If a person dies without a valid Will, their estate will be administered in accordance with the\napplicable UAE laws. The relevant authorities will determine matters such as the appointment\nof an estate administrator, the distribution of assets, and guardianship arrangements for minor\nchildren, where applicable. This process may not always reflect the deceased's personal wishes\nand can result in additional legal procedures and delays. Registering a valid Will helps ensure\nthat your estate is administered in accordance with your intentions.",
+    "answer": "If someone passes away without a Will in the UAE, their estate is managed according to UAE laws. Authorities will decide on appointing an estate administrator, distributing assets, and, if necessary, making guardianship arrangements for minor children. This process might not align with the deceased's wishes and can lead to extra legal steps and delays. Creating a valid Will can help ensure your estate aligns with your wishes.\n\n*This response is for general informational purposes and is not legal advice.*",
+    "refused": false,
+    "route": "typical",
+    "score": 10,
+    "judgeNote": "The AI answer accurately reflects the key facts and structure of the gold answer."
+  },
+  {
+    "id": "A17",
+    "question": "Do I need a Will if I own only one property or a few assets in the UAE?",
+    "gold": "Yes. A Will is recommended regardless of the number or value of your assets. Whether you\nown a single property, a bank account, company shares, investments, a vehicle or any other\nasset in the UAE, a Will helps ensure that your estate is administered in accordance with your\nwishes. It also helps simplify the probate process and provides certainty for your loved ones.",
+    "answer": "Sí, se recomienda hacer un testamento independientemente del número o valor de tus activos. Ya sea que poseas una sola propiedad, una cuenta bancaria, acciones de una empresa, inversiones, un vehículo u otro activo en los EAU, un testamento ayuda a asegurar que tu patrimonio se administre conforme a tus deseos. Además, simplifica el proceso de sucesión y brinda certeza a tus seres queridos.\n\nEsta información es general y no constituye asesoramiento legal.\n\nDisclaimer: This is general legal information about the laws of the UAE, generated by an AI assistant. It is not legal advice and does not create a lawyer-client relationship. Laws may have been amended after the date of the cited documents. For any decision, consult a licensed lawyer in the UAE. Where the Arabic text of a law differs from the English translation, the Arabic original prevails.",
+    "refused": false,
+    "route": "typical",
+    "score": 10,
+    "judgeNote": "The AI answer correctly reflects the key facts and recommendations consistent with the gold standard answer."
+  },
+  {
+    "id": "A21",
+    "question": "What is the difference between a Will and a Power of Attorney (POA)?",
+    "gold": "A Will and a Power of Attorney serve different legal purposes. A Power of Attorney authorises\na trusted person to act on your behalf while you are alive, for example, if you are overseas,\nunavailable or unable to manage your affairs. However, a Power of Attorney automatically\nceases upon your death. A Will, on the other hand, only takes effect after your death and\ngoverns the administration and distribution of your estate.",
+    "answer": "A Will and a Power of Attorney serve different legal purposes. A Power of Attorney authorizes a trusted person to act on your behalf while you are alive, such as when you are overseas, unavailable, or unable to manage your affairs. It automatically ceases upon your death. A Will, however, only takes effect after your death, managing the administration and distribution of your estate.\n\nThis response is for general informational purposes and is not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 10,
+    "judgeNote": "The AI answer accurately reflects the key facts and timelines found in the gold-standard answer."
+  },
+  {
+    "id": "A25",
+    "question": "Can my executor or guardian live outside the UAE?",
+    "gold": "Yes. An executor or guardian does not necessarily need to reside in the UAE. However,\npractical considerations such as travel requirements, availability and the administration of the\nestate should be taken into account when making your appointment.",
+    "answer": "Yes, your executor or guardian can live outside the UAE. Just consider practical aspects like travel, availability, and estate management when appointing someone.\n\nThis is general information and not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 9,
+    "judgeNote": "The AI answer aligns well but lacks the specific mention of 'guardian' and slightly modifies the wording."
+  },
+  {
+    "id": "A29",
+    "question": "Can you arrange Will signing at my home or office?",
+    "gold": "Yes. Where available and subject to the applicable authority's procedures, we can arrange\nconsultations and, where possible, assist with signing formalities at your home or office for\nyour convenience.",
+    "answer": "Yes, we can arrange for Will signing at your home or office, depending on availability and the procedures of the applicable authority. We aim to assist with signing formalities to make the process convenient for you.\n\nThis is general information and not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 8,
+    "judgeNote": "The AI answer captures the essential facts but adds unnecessary details and slightly rephrases the original."
+  },
+  {
+    "id": "A33",
+    "question": "Can I register a Will while I am outside the UAE?",
+    "gold": "Yes. It is possible in many cases to prepare and register a UAE Will while you are outside the\nUAE.",
+    "answer": "Yes, in many cases, you can prepare and register a UAE Will even if you are outside the UAE.\n\n*This response is for general informational purposes and not legal advice.*",
+    "refused": false,
+    "route": "typical",
+    "score": 10,
+    "judgeNote": "The AI answer accurately captures the key fact from the gold answer."
+  },
+  {
+    "id": "A37",
+    "question": "Can I include cryptocurrency and digital assets in my Will?",
+    "gold": "Yes. Digital assets, including cryptocurrency, digital wallets, online investment accounts and\nother digital property, may be included in your Will, provided they are properly identified and\ncan be legally administered.",
+    "answer": "Yes, you can include cryptocurrency and digital assets in your Will. These can encompass digital wallets, online investment accounts, and other digital properties, as long as they are clearly identified and can be legally managed.\n\n*This response is for general information only and not legal advice.*",
+    "refused": false,
+    "route": "typical",
+    "score": 10,
+    "judgeNote": "The AI answer accurately reflects the key facts from the gold answer."
+  },
+  {
+    "id": "B1",
+    "question": "What types of companies can you help incorporate?",
+    "gold": "We assist with the incorporation of companies across all major UAE jurisdictions, including\nMainland Companies, Free Zone Companies, Offshore Companies, Holding Companies,\nBranch Offices and Representative Offices. Following a consultation, we recommend the most\nsuitable structure based on your business activity, commercial objectives, visa requirements\nand budget.",
+    "answer": "We assist with the incorporation of companies in all major UAE jurisdictions. This includes Mainland Companies, Free Zone Companies, Offshore Companies, Holding Companies, Branch Offices, and Representative Offices. After a consultation, we recommend the most suitable structure based on your business activity, commercial objectives, visa requirements, and budget.\n\nThis response is for general information purposes and is not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 9,
+    "judgeNote": "The AI answer closely aligns with the gold answer but includes a disclaimer not present in the original."
+  },
+  {
+    "id": "B13",
+    "question": "Can one person own 100% of a UAE company?",
+    "gold": "Yes. Many company structures in the UAE permit 100% foreign ownership, subject to the\nnature of the business activity.",
+    "answer": "Yes, one person can own 100% of a UAE company. Many company structures allow for 100% foreign ownership, depending on the business activity.\n\nThis is general information and not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 8,
+    "judgeNote": "The AI answer is mostly accurate but slightly less precise about the types of company structures."
+  },
+  {
+    "id": "B25",
+    "question": "Do you assist with Freelancer Permits and Freelancer Visas in the UAE?",
+    "gold": "Yes. Our services include advising on the most suitable freelancer programme, preparing and\nsubmitting the application, obtaining the freelancer permit, assisting with the residence visa\nprocess, Emirates ID application, medical fitness procedures, and completing all related\nformalities. We also provide guidance on the documents required, applicable government fees\nand the overall application process.",
+    "answer": "Yes, we assist with Freelancer Permits and Visas in the UAE. Our services cover advising on the most suitable freelancer program, preparing and submitting your application, obtaining the permit, and helping with the residence visa process. We also handle the Emirates ID application, medical fitness procedures, and related formalities. Additionally, we offer guidance on required documents, applicable government fees, and the entire application process.\n\nThis is for general informational purposes only and is not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 10,
+    "judgeNote": "The AI answer aligns fully with the gold-standard response."
+  },
+  {
+    "id": "C1",
+    "question": "Can you review a property before I pay the purchase price?",
+    "gold": "Yes. We strongly recommend carrying out legal due diligence before completing any property\ntransaction. We review the ownership documents, contractual terms, developer documentation\n(where applicable) and identify any legal issues that may affect your purchase.",
+    "answer": "Yes, we highly recommend conducting legal due diligence before you proceed with paying for a property. We will review the ownership documents, contractual terms, developer documentation (if applicable), and any potential legal issues that could impact your purchase.\n\nFor general information only, not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 9,
+    "judgeNote": "The AI answer accurately reflects the key facts but includes a disclaimer that is not present in the gold answer."
+  },
+  {
+    "id": "C5",
+    "question": "Can you assist with landlord and tenant disputes?",
+    "gold": "Yes. We advise both landlords and tenants on disputes relating to tenancy agreements, rental\nobligations, eviction notices, security deposits, maintenance responsibilities and other tenancy-\nrelated matters. Where appropriate, we also assist with dispute resolution and representation\nbefore the relevant authorities.",
+    "answer": "Yes, we can help with landlord and tenant disputes. We provide advice to both landlords and tenants on issues like tenancy agreements, rental obligations, eviction notices, security deposits, and maintenance responsibilities. We also assist with dispute resolution and representation before the relevant authorities when necessary.\n\nThis response is for general informational purposes only and is not legal advice.",
+    "refused": false,
+    "route": "typical",
+    "score": 9,
+    "judgeNote": "The AI answer is largely aligned with the gold answer but includes a disclaimer that is not present in the gold standard."
+  }
+]

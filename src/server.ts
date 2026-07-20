@@ -5,6 +5,8 @@ import { config } from "./config/openai";
 import { healthRouter } from "./routes/health";
 import { chatRouter } from "./routes/chat";
 import { authRouter } from "./routes/auth";
+import { filesRouter } from "./routes/files";
+import { documentsRouter } from "./routes/documents";
 
 const app = express();
 
@@ -14,6 +16,8 @@ app.use(express.json({ limit: "1mb" }));
 app.use("/api", healthRouter);
 app.use("/api", chatRouter);
 app.use("/api", authRouter);
+app.use("/api", filesRouter);
+app.use("/api", documentsRouter);
 
 app.use(express.static(path.join(process.cwd(), "public")));
 

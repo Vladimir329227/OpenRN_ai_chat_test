@@ -12,27 +12,51 @@ export interface ConsultResult {
   citations: FileCitation[];
 }
 
+export interface ConsultOptions {
+  /** Extra vector store ids to search in addition to the legal knowledge base. */
+  vectorStoreIds?: string[];
+  /** OpenAI file ids of images attached to this question (vision input). */
+  imageFileIds?: string[];
+  /** OpenAI file ids of documents attached to this question (input_file). */
+  docFileIds?: string[];
+}
+
 /**
  * Calls the Responses API with the file_search tool so the model answers
- * grounded in the legal knowledge base (Vector Store) and returns citations.
+ * grounded in the legal knowledge base (and the user's vector store), and
+ * supports per-question attachments (images and documents).
  */
 export async function consult(
   message: string,
-  previousResponseId?: string
+  previousResponseId?: string,
+  opts: ConsultOptions = {}
 ): Promise<ConsultResult> {
-  const tools = hasKnowledgeBase
-    ? [
-        {
-          type: "file_search" as const,
-          vector_store_ids: [config.vectorStoreId],
-        },
-      ]
-    : [];
+  const vectorStoreIds = [
+    ...(hasKnowledgeBase ? [config.vectorStoreId] : []),
+    ...(opts.vectorStoreIds ?? []),
+  ].filter(Boolean);
+
+  const tools =
+    vectorStoreIds.length > 0
+      ? [{ type: "file_search" as const, vector_store_ids: vectorStoreIds }]
+      : [];
+
+  // Build a multimodal user message: text + any image/document attachments.
+  const content: any[] = [{ type: "input_text", text: message }];
+  for (const fileId of opts.imageFileIds ?? []) {
+    content.push({ type: "input_image", file_id: fileId });
+  }
+  for (const fileId of opts.docFileIds ?? []) {
+    content.push({ type: "input_file", file_id: fileId });
+  }
+
+  const input =
+    content.length > 1 ? [{ role: "user" as const, content }] : message;
 
   const response = await openai.responses.create({
     model: config.answerModel,
     instructions: SYSTEM_INSTRUCTIONS,
-    input: message,
+    input: input as any,
     tools,
     ...(previousResponseId ? { previous_response_id: previousResponseId } : {}),
   });

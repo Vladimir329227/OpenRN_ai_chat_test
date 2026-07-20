@@ -20,3 +20,12 @@ Thumbs.db
 # Legal source documents (may be large / licensed) - keep metadata, ignore binaries
 data/documents/*.pdf
 data/documents/*.docx
+
+# Per-user uploaded file metadata (contains user emails + OpenAI file ids)
+data/user-files.json
+
+# Local copies of uploaded files (used only for the in-app viewer)
+data/uploads/
+
+# Runtime Will-intake sessions (may contain client PII)
+data/jlc/intake_sessions.json

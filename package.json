@@ -8,7 +8,10 @@
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
     "start": "node dist/src/server.js",
-    "ingest": "tsx scripts/ingest.ts"
+    "ingest": "tsx scripts/ingest.ts",
+    "import:dubai-courts": "tsx scripts/import_dubai_courts.ts",
+    "parse:jlc": "python scripts/parse_jlc_assets.py",
+    "eval:jlc": "tsx scripts/eval_jlc_faq.ts"
   },
   "dependencies": {
     "cors": "^2.8.5",
@@ -16,12 +19,14 @@
     "express": "^4.21.2",
     "google-auth-library": "^10.7.0",
     "jsonwebtoken": "^9.0.3",
+    "multer": "^2.2.0",
     "openai": "^4.104.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
     "@types/express": "^4.17.21",
     "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.1.0",
     "@types/node": "^22.10.5",
     "tsx": "^4.19.2",
     "typescript": "^5.7.3"

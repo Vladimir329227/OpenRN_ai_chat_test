@@ -34,8 +34,9 @@ export async function isUaeLegalTopic(message: string): Promise<boolean> {
     const verdict = (response.output_text ?? "").trim().toUpperCase();
     return verdict.startsWith("YES");
   } catch (err) {
-    console.warn("Topic classification failed, refusing by default:", err);
-    return false;
+    // Fail open so transient classifier errors do not block legitimate UAE questions.
+    console.warn("Topic classification failed, allowing by default:", err);
+    return true;
   }
 }
 

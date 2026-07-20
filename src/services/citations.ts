@@ -68,8 +68,12 @@ function resolveDocument(
   return undefined;
 }
 
-function isOfficialUrl(url: string | undefined): url is string {
-  return Boolean(url && /^https?:\/\//i.test(url));
+/** Official https portal OR local Open RN document viewer path. */
+function isCitableUrl(url: string | undefined): url is string {
+  if (!url) return false;
+  if (/^https?:\/\//i.test(url)) return true;
+  // Offline Dubai Courts judgments (and similar) served by /api/documents/:filename
+  return /^\/api\/documents\/[^/]+$/i.test(url);
 }
 
 /**
@@ -92,8 +96,9 @@ export function sanitizeAnswerText(answer: string, docs: DocumentMeta[] = loadDo
 }
 
 /**
- * Maps file_citation annotations returned by file_search to official source links
- * defined in data/documents.json. Local filenames are never exposed to the client.
+ * Maps file_citation annotations returned by file_search to source links
+ * defined in data/documents.json (official portals or local /api/documents/...).
+ * Local .txt filenames are never exposed to the client.
  */
 export function mapCitationsToSources(citations: FileCitation[]): Source[] {
   const docs = loadDocuments();
@@ -103,7 +108,7 @@ export function mapCitationsToSources(citations: FileCitation[]): Source[] {
 
   for (const citation of citations) {
     const doc = resolveDocument(citation, lookups);
-    if (!doc || !isOfficialUrl(doc.url) || seen.has(doc.url)) continue;
+    if (!doc || !isCitableUrl(doc.url) || seen.has(doc.url)) continue;
 
     seen.add(doc.url);
     sources.push({

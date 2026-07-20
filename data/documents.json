@@ -70,5 +70,661 @@
     "language": "en",
     "topic": "real-estate",
     "fileId": "file-N8KQZhQtph4LDZsfaD3eRy"
+  },
+  {
+    "filename": "labour-relations-law-en.txt",
+    "title": "Federal Decree-Law No. 33 of 2021 on the Regulation of Labour Relations",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1541",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "labour"
+  },
+  {
+    "filename": "labour-executive-regulations-en.txt",
+    "title": "Cabinet Resolution No. 1 of 2022 on the Executive Regulations of Federal Decree-Law No. 33 of 2021 (Labour Relations)",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1547",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "labour"
+  },
+  {
+    "filename": "companies-commercial-law-en.txt",
+    "title": "Federal Decree-Law No. 32 of 2021 on Commercial Companies",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1542",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "companies"
+  },
+  {
+    "filename": "civil-transactions-law-en.txt",
+    "title": "Federal Decree-Law of 2025 Promulgating the Civil Transactions Law (replaces the former Federal Law No. 5 of 1985 Civil Code)",
+    "url": "https://uaelegislation.gov.ae/en/legislations/4011",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "civil-code"
+  },
+  {
+    "filename": "data-protection-pdpl-en.txt",
+    "title": "Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL)",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1972",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "data-protection"
+  },
+  {
+    "filename": "arbitration-law-en.txt",
+    "title": "Federal Law No. 6 of 2018 on Arbitration",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1069",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "arbitration"
+  },
+  {
+    "filename": "penal-code-en.txt",
+    "title": "Federal Decree-Law No. 31 of 2021 Promulgating the Crimes and Penalties Law (Penal Code)",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1529",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "criminal"
+  },
+  {
+    "filename": "cybercrime-law-en.txt",
+    "title": "Federal Decree-Law No. 34 of 2021 on Countering Rumours and Cybercrimes",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1526",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "cybercrime"
+  },
+  {
+    "filename": "traffic-law-en.txt",
+    "title": "Federal Decree-Law No. 14 of 2024 on Traffic Regulation (replaces the former Federal Law No. 21 of 1995)",
+    "url": "https://uaelegislation.gov.ae/en/legislations/2598",
+    "jurisdiction": "Federal",
+    "language": "en",
+    "topic": "traffic"
+  },
+  {
+    "filename": "realestate-tenancy-dubai-en.txt",
+    "title": "Law No. 26 of 2007 Regulating the Relationship Between Landlords and Tenants in the Emirate of Dubai (as amended by Law No. 33 of 2008)",
+    "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.pdf",
+    "jurisdiction": "Dubai",
+    "language": "en",
+    "topic": "real-estate-tenancy"
+  },
+  {
+    "filename": "dc-2026-civil-11-1011-d108.txt",
+    "title": "Dubai Courts judgment 2026/11/1011 decision 108 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-11-1011-d108.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-CQcrazYWEMaSNZQFP9AVAB"
+  },
+  {
+    "filename": "dc-2026-civil-11-198-d107.txt",
+    "title": "Dubai Courts judgment 2026/11/198 decision 107 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-11-198-d107.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-6kddwLu7xcj4kyA4HNwao5"
+  },
+  {
+    "filename": "dc-2026-civil-11-313-d113.txt",
+    "title": "Dubai Courts judgment 2026/11/313 decision 113 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-11-313-d113.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-QRUxRvXtYMfofXtpDahHoj"
+  },
+  {
+    "filename": "dc-2026-civil-11-689-d116.txt",
+    "title": "Dubai Courts judgment 2026/11/689 decision 116 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-11-689-d116.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-2JQ7umUHpLtwUiYGUDqjho"
+  },
+  {
+    "filename": "dc-2026-civil-152-811-d3.txt",
+    "title": "Dubai Courts judgment 2026/152/811 decision 3 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-152-811-d3.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-MRQHGLh1f9EWbZbfuM5hEs"
+  },
+  {
+    "filename": "dc-2026-civil-22-970-d7.txt",
+    "title": "Dubai Courts judgment 2026/22/970 decision 7 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-22-970-d7.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-GLK4Nt3Hb6p3A7HrH6kiM6"
+  },
+  {
+    "filename": "dc-2026-civil-311-23-d108.txt",
+    "title": "Dubai Courts judgment 2026/311/23 decision 108 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-311-23-d108.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-UXyy24jdfxahNLx7oeRNjd"
+  },
+  {
+    "filename": "dc-2026-civil-311-26-d8.txt",
+    "title": "Dubai Courts judgment 2026/311/26 decision 8 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-311-26-d8.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-PbtyKuLd4AqRwcejjXHmEN"
+  },
+  {
+    "filename": "dc-2026-civil-311-34-d5.txt",
+    "title": "Dubai Courts judgment 2026/311/34 decision 5 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-311-34-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-5otzp9iKcMMouF73ovbVgM"
+  },
+  {
+    "filename": "dc-2026-civil-393-12-d110.txt",
+    "title": "Dubai Courts judgment 2026/393/12 decision 110 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-393-12-d110.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-HwxYPxcmBWBUQEB1sFa7Qx"
+  },
+  {
+    "filename": "dc-2026-civil-393-13-d111.txt",
+    "title": "Dubai Courts judgment 2026/393/13 decision 111 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-393-13-d111.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-2ht6pLNTGDLsGPdLQUWKz8"
+  },
+  {
+    "filename": "dc-2026-civil-393-3-d8.txt",
+    "title": "Dubai Courts judgment 2026/393/3 decision 8 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-393-3-d8.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-4hSPeGry6jbrNVawfG91bM"
+  },
+  {
+    "filename": "dc-2026-civil-393-7-d120.txt",
+    "title": "Dubai Courts judgment 2026/393/7 decision 120 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-393-7-d120.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-AhmVTptSJ57Xi9XRYNcnqe"
+  },
+  {
+    "filename": "dc-2026-civil-394-2-d111.txt",
+    "title": "Dubai Courts judgment 2026/394/2 decision 111 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-394-2-d111.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-AMPjMFy3ShtZ9ESkgWND8t"
+  },
+  {
+    "filename": "dc-2026-civil-394-3-d109.txt",
+    "title": "Dubai Courts judgment 2026/394/3 decision 109 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-394-3-d109.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-4LyKMn5GPCrr1yePMgyQY3"
+  },
+  {
+    "filename": "dc-2026-civil-440-1072-d5.txt",
+    "title": "Dubai Courts judgment 2026/440/1072 decision 5 (civil / legal capacity أهلية — not personal status)",
+    "url": "/api/documents/dc-2026-civil-440-1072-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "family-capacity-proxy",
+    "fileId": "file-46YDCJsSyMF2bJ7qSuH9sH"
+  },
+  {
+    "filename": "dc-2026-re-18-10-d19.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/10 decision 19",
+    "url": "/api/documents/dc-2026-re-18-10-d19.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-5C5mc8qF47nw4ZYURe6jYT"
+  },
+  {
+    "filename": "dc-2026-re-18-11-d14.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/11 decision 14",
+    "url": "/api/documents/dc-2026-re-18-11-d14.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-L1WfJHgbpxmNJkZ8wYoW5U"
+  },
+  {
+    "filename": "dc-2026-re-18-12-d16.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/12 decision 16",
+    "url": "/api/documents/dc-2026-re-18-12-d16.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-GMU2euPHFBrGvn3GCYmX3M"
+  },
+  {
+    "filename": "dc-2026-re-18-14-d23.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/14 decision 23",
+    "url": "/api/documents/dc-2026-re-18-14-d23.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-KsHSpb4LjSGZtn6dcSAT2b"
+  },
+  {
+    "filename": "dc-2026-re-18-15-d13.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/15 decision 13",
+    "url": "/api/documents/dc-2026-re-18-15-d13.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-BXG8fT6DRM6bUVaxdBgZ6s"
+  },
+  {
+    "filename": "dc-2026-re-18-2-d15.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/2 decision 15",
+    "url": "/api/documents/dc-2026-re-18-2-d15.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-JUPX2bDw78PRqREVXsVgH9"
+  },
+  {
+    "filename": "dc-2026-re-18-4-d16.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/4 decision 16",
+    "url": "/api/documents/dc-2026-re-18-4-d16.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-4KcgxR9khBEkNAWuCaXi6S"
+  },
+  {
+    "filename": "dc-2026-re-18-5-d11.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/5 decision 11",
+    "url": "/api/documents/dc-2026-re-18-5-d11.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-LzhhGoAJi2t58EYo4wZXZ9"
+  },
+  {
+    "filename": "dc-2026-re-18-6-d125.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/6 decision 125",
+    "url": "/api/documents/dc-2026-re-18-6-d125.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-BCLV6ZMCMmj1hxJ13huQ6S"
+  },
+  {
+    "filename": "dc-2026-re-18-7-d13.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/7 decision 13",
+    "url": "/api/documents/dc-2026-re-18-7-d13.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-8M78haCzEtqiuxrnBoGHzF"
+  },
+  {
+    "filename": "dc-2026-re-18-8-d10.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/8 decision 10",
+    "url": "/api/documents/dc-2026-re-18-8-d10.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-MBL7Sp3SJHAHA5WdDbddEB"
+  },
+  {
+    "filename": "dc-2026-re-18-9-d7.txt",
+    "title": "Dubai Courts real-estate judgment 2026/18/9 decision 7",
+    "url": "/api/documents/dc-2026-re-18-9-d7.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-XJv9py2T39euSbxooQrzLG"
+  },
+  {
+    "filename": "dc-2026-re-26-1-d12.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/1 decision 12",
+    "url": "/api/documents/dc-2026-re-26-1-d12.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-66na8TNSS7STj4nkBe3gbN"
+  },
+  {
+    "filename": "dc-2026-re-26-10-d26.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/10 decision 26",
+    "url": "/api/documents/dc-2026-re-26-10-d26.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-Q79fSZ8NyZLbhdrbnyNFDT"
+  },
+  {
+    "filename": "dc-2026-re-26-11-d131.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/11 decision 131",
+    "url": "/api/documents/dc-2026-re-26-11-d131.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-JrstoKD5aujznparNxGEzz"
+  },
+  {
+    "filename": "dc-2026-re-26-12-d119.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/12 decision 119",
+    "url": "/api/documents/dc-2026-re-26-12-d119.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-DKktwNTt5UbwtCmmbg7TUd"
+  },
+  {
+    "filename": "dc-2026-re-26-13-d14.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/13 decision 14",
+    "url": "/api/documents/dc-2026-re-26-13-d14.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-1iLRBv9v7yvdyFxHNupwcD"
+  },
+  {
+    "filename": "dc-2026-re-26-14-d11.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/14 decision 11",
+    "url": "/api/documents/dc-2026-re-26-14-d11.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-QihauwaqgZjVf5jQDNNDgc"
+  },
+  {
+    "filename": "dc-2026-re-26-15-d118.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/15 decision 118",
+    "url": "/api/documents/dc-2026-re-26-15-d118.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-Fqe1H7m6EresUVayDDrpfp"
+  },
+  {
+    "filename": "dc-2026-re-26-16-d6.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/16 decision 6",
+    "url": "/api/documents/dc-2026-re-26-16-d6.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-NYfoTj215Rj4MCbFrr6HzD"
+  },
+  {
+    "filename": "dc-2026-re-26-2-d10.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/2 decision 10",
+    "url": "/api/documents/dc-2026-re-26-2-d10.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-GCkQ5sa7wygNAZEMa37He7"
+  },
+  {
+    "filename": "dc-2026-re-26-3-d8.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/3 decision 8",
+    "url": "/api/documents/dc-2026-re-26-3-d8.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-MTAw1Uo8pk77kSXM87pgVk"
+  },
+  {
+    "filename": "dc-2026-re-26-5-d7.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/5 decision 7",
+    "url": "/api/documents/dc-2026-re-26-5-d7.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-Jkv3EnMQCWwPhQ9wkJzbYG"
+  },
+  {
+    "filename": "dc-2026-re-26-6-d128.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/6 decision 128",
+    "url": "/api/documents/dc-2026-re-26-6-d128.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-Cv4pGENqq865PSsPDQfy3c"
+  },
+  {
+    "filename": "dc-2026-re-26-7-d117.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/7 decision 117",
+    "url": "/api/documents/dc-2026-re-26-7-d117.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-Y3ttgH3WHBwq1becBWdsTZ"
+  },
+  {
+    "filename": "dc-2026-re-26-8-d6.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/8 decision 6",
+    "url": "/api/documents/dc-2026-re-26-8-d6.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-AUa85WZzJGgkZSV2EZJbGi"
+  },
+  {
+    "filename": "dc-2026-re-26-9-d124.txt",
+    "title": "Dubai Courts real-estate judgment 2026/26/9 decision 124",
+    "url": "/api/documents/dc-2026-re-26-9-d124.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-BUxPB6cqPdeseugMLfFCeR"
+  },
+  {
+    "filename": "dc-2026-re-322-1-d7.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/1 decision 7",
+    "url": "/api/documents/dc-2026-re-322-1-d7.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-Q9WasHZ48cYyKDPxMn5b6k"
+  },
+  {
+    "filename": "dc-2026-re-322-10-d10.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/10 decision 10",
+    "url": "/api/documents/dc-2026-re-322-10-d10.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-U8qfzNMBSy6ymXR1m4dcsp"
+  },
+  {
+    "filename": "dc-2026-re-322-12-d9.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/12 decision 9",
+    "url": "/api/documents/dc-2026-re-322-12-d9.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-9wHef1fa2B3y1o63GhG4mG"
+  },
+  {
+    "filename": "dc-2026-re-322-13-d8.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/13 decision 8",
+    "url": "/api/documents/dc-2026-re-322-13-d8.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-PVep6hfSMLJMc5625nW8W5"
+  },
+  {
+    "filename": "dc-2026-re-322-14-d16.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/14 decision 16",
+    "url": "/api/documents/dc-2026-re-322-14-d16.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-XPzzqmo4pSCNcHtY9VEBsV"
+  },
+  {
+    "filename": "dc-2026-re-322-15-d11.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/15 decision 11",
+    "url": "/api/documents/dc-2026-re-322-15-d11.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-KHWHxhibLp2ZZAsK1RcQPs"
+  },
+  {
+    "filename": "dc-2026-re-322-2-d6.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/2 decision 6",
+    "url": "/api/documents/dc-2026-re-322-2-d6.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-1d7Pd3PmyiK4KesbUe69nm"
+  },
+  {
+    "filename": "dc-2026-re-322-3-d20.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/3 decision 20",
+    "url": "/api/documents/dc-2026-re-322-3-d20.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-WsbtcqmQis1vU1YcaeDkNq"
+  },
+  {
+    "filename": "dc-2026-re-322-6-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/6 decision 5",
+    "url": "/api/documents/dc-2026-re-322-6-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-28KquwnfpPU3uu35JjMfSE"
+  },
+  {
+    "filename": "dc-2026-re-322-8-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/322/8 decision 5",
+    "url": "/api/documents/dc-2026-re-322-8-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-1JuCB7c5Zn4uR64BtHkXXY"
+  },
+  {
+    "filename": "dc-2026-re-458-10-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/10 decision 5",
+    "url": "/api/documents/dc-2026-re-458-10-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-WiS2byiEnvbo3qaLyQnSKz"
+  },
+  {
+    "filename": "dc-2026-re-458-12-d6.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/12 decision 6",
+    "url": "/api/documents/dc-2026-re-458-12-d6.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-6qi2Fkna77CiJCe48Z3Na6"
+  },
+  {
+    "filename": "dc-2026-re-458-13-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/13 decision 5",
+    "url": "/api/documents/dc-2026-re-458-13-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-Bt7sLTcFSWtJYuHC5VH2Qi"
+  },
+  {
+    "filename": "dc-2026-re-458-2-d4.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/2 decision 4",
+    "url": "/api/documents/dc-2026-re-458-2-d4.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-NWw8DwfiWn6a64eid5C8SJ"
+  },
+  {
+    "filename": "dc-2026-re-458-3-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/3 decision 5",
+    "url": "/api/documents/dc-2026-re-458-3-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-8raVd6VYZ73KQnB2GYZw5S"
+  },
+  {
+    "filename": "dc-2026-re-458-4-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/4 decision 5",
+    "url": "/api/documents/dc-2026-re-458-4-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-DaedSvcdmS7TQH6xgTtacZ"
+  },
+  {
+    "filename": "dc-2026-re-458-5-d11.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/5 decision 11",
+    "url": "/api/documents/dc-2026-re-458-5-d11.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-RRBtKZoeJU1B6ZDDnDR4eo"
+  },
+  {
+    "filename": "dc-2026-re-458-6-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/6 decision 5",
+    "url": "/api/documents/dc-2026-re-458-6-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-T5vEBbrqVdP5TEbv3ez4K4"
+  },
+  {
+    "filename": "dc-2026-re-458-7-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/7 decision 5",
+    "url": "/api/documents/dc-2026-re-458-7-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-LQGqFVkAdhi2teLpEQauJC"
+  },
+  {
+    "filename": "dc-2026-re-458-8-d5.txt",
+    "title": "Dubai Courts real-estate judgment 2026/458/8 decision 5",
+    "url": "/api/documents/dc-2026-re-458-8-d5.txt",
+    "jurisdiction": "Dubai",
+    "language": "ar",
+    "topic": "real-estate",
+    "fileId": "file-QnSGSDaYh1iwqLuxjv8zus"
+  },
+  {
+    "filename": "jlc-response-guide-en.txt",
+    "title": "Just Legal Consultancy Response Guide (Wills, POA, company, property FAQs)",
+    "url": "/api/documents/jlc-response-guide-en.txt",
+    "jurisdiction": "UAE",
+    "language": "en",
+    "topic": "jlc-faq",
+    "fileId": "file-1o1xhkBR8Mbonx9poSmqoG"
   }
 ]

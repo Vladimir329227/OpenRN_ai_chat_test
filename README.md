@@ -126,10 +126,44 @@ The demo page is a self-contained client. Notable features:
 - Conversation history ("Recents") is stored client-side in `localStorage`, namespaced
   per signed-in email (guests share a `guest` bucket). Click an item to reopen it, or the
   "x" to delete it. For production, move this to a backend database keyed to the user.
-- Google sign-in: set `GOOGLE_CLIENT_ID` near the top of the `<script>` in
-  `public/index.html` to your OAuth Web Client ID from the Google Cloud Console. Without it,
-  the Google button shows a hint and you can use email/guest. The demo decodes the Google
-  JWT client-side; for production, verify the token on the server.
+- Google sign-in is verified server-side: set `GOOGLE_CLIENT_ID` (and `SESSION_SECRET`) in
+  `.env`. The browser sends Google's ID token to `POST /api/auth/google`, which verifies it
+  with Google and issues a signed session JWT. The client reads the Client ID from
+  `GET /api/config`. Without a Client ID the Google button shows a hint; email/guest still work.
+- Email sign-in (`POST /api/auth/email`) also issues a session JWT so the user can use
+  authenticated features (file upload, personal catalog). It is a soft identity (no password).
+
+## File upload and personal catalog
+
+Signed-in users (Google or email) can attach files and build a personal, searchable library.
+Guests cannot upload.
+
+- Supported types: documents (`pdf`, `txt`, `md`, `doc`, `docx`) and images (`png`, `jpeg`,
+  `webp`, `gif`). Max 20 MB per file.
+- Documents are uploaded to OpenAI and indexed into the user's own Vector Store, so the AI can
+  search them via `file_search` (RAG) in later questions.
+- Images are sent to the model as a vision input when attached to a question. Note: `file_search`
+  cannot index images, so images are not RAG-searchable - they work as per-question attachments
+  and are shown in the catalog.
+- Attaching a file to a question relaxes the topic guardrail (so "review my contract" is allowed),
+  while moderation still applies.
+- Viewer: the catalog can preview images, PDFs, and text. OpenAI does not allow downloading
+  uploaded input files back, so the server keeps a local copy of the bytes (in `data/uploads/`,
+  git-ignored) purely to power the viewer. File metadata and each user's Vector Store id are kept
+  in `data/user-files.json` (git-ignored). For production, move these to a database/object store.
+
+File API endpoints (all require `Authorization: Bearer <session-jwt>`):
+
+- `POST /api/files` - multipart `file` field; uploads and (for docs) indexes into the user store.
+- `GET /api/files` - list the user's files (catalog).
+- `GET /api/files/:id/content` - stream a file for viewing.
+- `DELETE /api/files/:id` - remove from the vector store, OpenAI, local cache, and metadata.
+
+To attach files to a question, send their ids in the chat body:
+
+```json
+{ "message": "Review the notice period in my document", "attachments": ["file-abc123"] }
+```
 
 ### Prefilled question via GET request
 
